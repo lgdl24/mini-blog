@@ -1,4 +1,4 @@
-import React, { use, useState } from "react";
+import React, { useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import styled from "styled-components";
 import CommentList from "../list/CommentList";
@@ -53,7 +53,7 @@ function PostViewPage(props) {
   const { postId } = useParams();
 
   const post = data.find((item) => {
-    return item.id == postId;
+    return item.id === postId;
   });
 
   const [comment, setComment] = useState("");

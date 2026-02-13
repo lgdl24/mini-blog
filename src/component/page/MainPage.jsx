@@ -1,4 +1,3 @@
-import React from "react";
 import { useNavigate } from "react-router-dom";
 import PostList from "../list/PostList";
 import styled from "styled-components";
@@ -25,10 +24,8 @@ const Container = styled.div`
   }
 `;
 
-function MainPage(props) {
+function MainPage() {
   const navigate = useNavigate();
-
-  const {} = props;
 
   return (
     <Wrapper>
